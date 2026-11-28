@@ -103,7 +103,8 @@ window. The memory is $\log\max_t|\Omega_t|+\log m+O(1)$ qubits at the rank rate
 
 The quantum side of the device is thus unconditional; what remains is the containment of a classical chain. Discarded branches can come back to
 the window through the unitary completion, which is why the error is $(1+\sqrt n)$ times the square root of the discarded weight and not the
-weight itself. Random permutations inside classes of points make the chain mix.
+weight itself. Random permutations inside classes of points make the chain mix. In the applications below, $\Omega$ is replaced by the union
+$\Omega_W$ of the windows and their images under the slot words; the proof of Corollary~\ref{cor:balance} shows why this is allowed.
 
 \begin{lemma}[Random class permutations]\label{lem:classperm}
 Fix windows and partitions of each $\Omega_{t-1}$ into \emph{classes} in advance, and let $\beta_t$ be independent uniformly random permutations of

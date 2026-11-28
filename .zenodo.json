@@ -2,7 +2,7 @@
   "title": "The memory and purity cost of immediate delivery",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "creators": [
     {
       "name": "Douglas, Seth"
@@ -26,7 +26,7 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "notes": "The authors' archive content is licensed CC BY 4.0. Software is additionally available under MIT at the recipient's option; see RIGHTS.md. This is a preprint, not a claim of journal peer review.",
+  "notes": "Version 1.0.1, November 2026: credit locators (Lie and Jeong; Musat), four wording corrections and one corrected display in the proof of Lemma A.3; no statement changes. Version 1.0.0 is 10.5281/zenodo.23198907. The authors' archive content is licensed CC BY 4.0. Software is additionally available under MIT at the recipient's option; see RIGHTS.md. This is a preprint, not a claim of journal peer review.",
   "related_identifiers": [
     {
       "identifier": "https://doi.org/10.5281/zenodo.23070869",

@@ -1,10 +1,20 @@
 # The memory and purity cost of immediate delivery
 
-Seth Douglas and Nidhal Mghirbi, October 2026.
+Seth Douglas and Nidhal Mghirbi, October 2026; version 1.0.1, November 2026.
 
 This repository holds the paper, its LaTeX source and the finite numerical checks that accompany it. It is
-version 1.0.0 (doi:10.5281/zenodo.23198907) of the Zenodo record doi:10.5281/zenodo.23198906; that concept DOI
-always resolves to the latest version.
+version 1.0.1 of the Zenodo record doi:10.5281/zenodo.23198906; that concept DOI always resolves to the latest
+version. Version 1.0.0 is doi:10.5281/zenodo.23198907.
+
+Version 1.0.1 changes credit locators, wording and one display in a proof; no statement changes. The credit to Lie and Jeong (every
+catalytic channel is factorizable) now gives its place in their paper, Section III.A and Theorem 3. Section 2 points
+to Lemma 4.2 and to Musat's Proposition 3.8(ii) for the closure of the strongly factorizable channels, as Section 4
+already did. Lemma G.11 and the sentence after it say "zero leakage" where they said "exact", a word the paper
+uses for another kind of round. The proof of Lemma 8.3 indexes the measurement outcomes from 0, as the rest of that
+proof does. A sentence after Theorem H.7 says that its applications replace the point set by the windows and their
+images under the slot words, as the proof of Corollary H.10 explains. In the proof of Lemma A.3 (rectangular Gaussian packing) the Wick expansion of E Z^q has the column
+exponent c(γπ⁻¹) − 1, not c(γπ) − 1, and the cycle inequality is stated for γπ⁻¹; the moment bound, and so the lemma,
+are unchanged, since π ↦ π⁻¹ preserves the sum.
 
 How much memory does a device need to apply one quantum channel n times, if each output must leave before
 the next input arrives? The paper counts the qubits the device keeps, the qubits it exchanges for fresh ones,

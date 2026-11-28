@@ -12,7 +12,7 @@ Write $c_i=\sum_{k\in\Z/3}\omega_3^kP_i^k$ with $\omega_3=e^{2\pi i/3}$, and $Q_
 and $c_i,x_i$ commute with $Q_{\mathbf a}$. Measure $c_0,\dots,c_{N-1}$ one after another on the system, with outcomes $A_i$:
 $\Pr(A_{<i}=\mathbf a,A_i=k)=\nrm{P_i^kQ_{\mathbf a}\xi}_F^2=:p(\mathbf a,k)$.
 \begin{enumerate}[label=\arabic*.,itemsep=1pt]
-\item The reference is untouched, so $S(\rho)\ge I(A_1\cdots A_N:\mathrm{Ref})=\sum_iI(A_i:\mathrm{Ref}\mid A_{<i})$.
+\item The reference is untouched, so $S(\rho)\ge I(A_0\cdots A_{N-1}:\mathrm{Ref})=\sum_{i<N}I(A_i:\mathrm{Ref}\mid A_{<i})$.
 \item By $\nrm{(c-I)Y}_F^2=3\sum_{k\ne0}\nrm{P^kY}_F^2$ and $[c_i,Q_{\mathbf a}]=0$, $\Pr(A_i\ne0)=\frac13\sum_{\mathbf a}\nrm{Q_{\mathbf a}(c_i-I)\xi}_F^2=\Delta_i^2/3$, an equality.
 \item $x_iP_i^{-k}x_i=P_i^k$, $x_i$ commutes with $Q_{\mathbf a}$, and right multiplication by $x_i$ is unitary, so $\sqrt{p(\mathbf a,-k)}=\nrm{P_i^kQ_{\mathbf a}x_i\xi}_F$ and
 $\sqrt{p(\mathbf a,k)}=\nrm{P_i^kQ_{\mathbf a}\xi x_i}_F$; hence $\sum_{\mathbf a,k}(\sqrt{p(\mathbf a,k)}-\sqrt{p(\mathbf a,-k)})^2\le\sum_{\mathbf a}\nrm{Q_{\mathbf a}[x_i,\xi]}_F^2=\eta_i^2$, and the terms
