@@ -25,5 +25,5 @@ preferred-citation:
   year: 2026
   version: 1.0.1
   doi: 10.5281/zenodo.24638127
-  notes: "Preprint with accompanying verification scripts; see RIGHTS.md for license scope. Version 1.0.1 changes credit locators, wording and one display in the proof of Lemma A.3; no statement changes. The DOI is the concept DOI of all versions; a version DOI is recorded after minting. Version 1.0.0 is 10.5281/zenodo.23198907."
+  notes: "Preprint with accompanying verification scripts; see RIGHTS.md for license scope. Version 1.0.1 changes credit locators, wording and one display in the proof of Lemma A.3; no statement changes. The DOI is the version 1.0.1 DOI; the concept DOI of all versions is 10.5281/zenodo.23198906. Version 1.0.0 is 10.5281/zenodo.23198907."
   url: "https://doi.org/10.5281/zenodo.24638127"
