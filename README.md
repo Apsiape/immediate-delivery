@@ -3,7 +3,7 @@
 Seth Douglas and Nidhal Mghirbi, October 2026; version 1.0.1, November 2026.
 
 This repository holds the paper, its LaTeX source and the finite numerical checks that accompany it. It is
-version 1.0.1 of the Zenodo record doi:10.5281/zenodo.23198906; that concept DOI always resolves to the latest
+version 1.0.1 (doi:10.5281/zenodo.24638127) of the Zenodo record doi:10.5281/zenodo.23198906; that concept DOI always resolves to the latest
 version. Version 1.0.0 is doi:10.5281/zenodo.23198907.
 
 Version 1.0.1 changes credit locators, wording and one display in a proof; no statement changes. The credit to Lie and Jeong (every
